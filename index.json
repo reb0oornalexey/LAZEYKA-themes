@@ -1,6 +1,15 @@
 {
- "updated": 1795753987080,
+ "updated": 1795776554606,
  "themes": [
+  {
+   "id": "mwyuz1bo6ggxp",
+   "name": "Горы",
+   "author": "LexQuiet01",
+   "at": 1795776548275,
+   "theme": "themes/mwyuz1bo6ggxp/theme.json",
+   "preview": "themes/mwyuz1bo6ggxp/preview.jpg",
+   "wallpaper": "https://github.com/reb0oornalexey/LAZEYKA-themes/releases/download/gallery/mwyuz1bo6ggxp.jpg"
+  },
   {
    "id": "mwg6m99b2qrxj",
    "name": "Япония",
