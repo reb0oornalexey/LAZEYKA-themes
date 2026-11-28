@@ -1,6 +1,15 @@
 {
- "updated": 1795776554606,
+ "updated": 1795881076080,
  "themes": [
+  {
+   "id": "mx0l7go1fpfha",
+   "name": "Зима",
+   "author": "@LexQuiet01",
+   "at": 1795881071244,
+   "theme": "themes/mx0l7go1fpfha/theme.json",
+   "preview": "themes/mx0l7go1fpfha/preview.jpg",
+   "wallpaper": "https://github.com/reb0oornalexey/LAZEYKA-themes/releases/download/gallery/mx0l7go1fpfha.jpg"
+  },
   {
    "id": "mwyuz1bo6ggxp",
    "name": "Горы",
