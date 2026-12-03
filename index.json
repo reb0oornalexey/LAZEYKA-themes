@@ -1,6 +1,15 @@
 {
- "updated": 1795881076080,
+ "updated": 1796268604988,
  "themes": [
+  {
+   "id": "mx6zxedl5ubbv",
+   "name": "тема (кастом) №1",
+   "author": "mikas1337",
+   "at": 1796268599404,
+   "theme": "themes/mx6zxedl5ubbv/theme.json",
+   "preview": "themes/mx6zxedl5ubbv/preview.jpg",
+   "wallpaper": "https://github.com/reb0oornalexey/LAZEYKA-themes/releases/download/gallery/mx6zxedl5ubbv.jpg"
+  },
   {
    "id": "mx0l7go1fpfha",
    "name": "Зима",
